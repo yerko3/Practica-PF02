@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\yerko\\Desktop\\TDDPractica\\TDDPractica\\TDDPractica.csproj": {}
+    "C:\\Users\\Adrián\\Desktop\\Grado Superior - DAW\\2º\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\TDDPractica.csproj": {}
   },
   "projects": {
-    "C:\\Users\\yerko\\Desktop\\TDDPractica\\TDDPractica\\TDDPractica.csproj": {
+    "C:\\Users\\Adrián\\Desktop\\Grado Superior - DAW\\2º\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\TDDPractica.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\yerko\\Desktop\\TDDPractica\\TDDPractica\\TDDPractica.csproj",
+        "projectUniqueName": "C:\\Users\\Adrián\\Desktop\\Grado Superior - DAW\\2º\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\TDDPractica.csproj",
         "projectName": "TDDPractica",
-        "projectPath": "C:\\Users\\yerko\\Desktop\\TDDPractica\\TDDPractica\\TDDPractica.csproj",
-        "packagesPath": "C:\\Users\\yerko\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\yerko\\Desktop\\TDDPractica\\TDDPractica\\obj\\",
+        "projectPath": "C:\\Users\\Adrián\\Desktop\\Grado Superior - DAW\\2º\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\TDDPractica.csproj",
+        "packagesPath": "C:\\Users\\Adrián\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Adrián\\Desktop\\Grado Superior - DAW\\2º\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\yerko\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Adrián\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -66,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
