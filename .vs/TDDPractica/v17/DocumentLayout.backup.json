@@ -1,9 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\yerko\\source\\repos\\TDDPractica\\",
+  "WorkspaceRootPath": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B567A887-2B39-405B-A06F-B2B35801C116}|TDDPractica\\TDDPractica.csproj|c:\\users\\yerko\\source\\repos\\tddpractica\\tddpractica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B567A887-2B39-405B-A06F-B2B35801C116}|TDDPractica\\TDDPractica.csproj|c:\\users\\adri\u00E1n\\desktop\\grado superior - daw\\2\u00BA\\proyecto intermodular\\practica-pf02\\tddpractica\\funciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B567A887-2B39-405B-A06F-B2B35801C116}|TDDPractica\\TDDPractica.csproj|solutionrelative:tddpractica\\funciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{317B104B-CA6A-410B-9584-0C2ABBCCFDDF}|TestPruebasUnitariasApp\\TestPruebasUnitariasApp.csproj|c:\\users\\adri\u00E1n\\desktop\\grado superior - daw\\2\u00BA\\proyecto intermodular\\practica-pf02\\testpruebasunitariasapp\\funcionestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{317B104B-CA6A-410B-9584-0C2ABBCCFDDF}|TestPruebasUnitariasApp\\TestPruebasUnitariasApp.csproj|solutionrelative:testpruebasunitariasapp\\funcionestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B567A887-2B39-405B-A06F-B2B35801C116}|TDDPractica\\TDDPractica.csproj|c:\\users\\adri\u00E1n\\desktop\\grado superior - daw\\2\u00BA\\proyecto intermodular\\practica-pf02\\tddpractica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B567A887-2B39-405B-A06F-B2B35801C116}|TDDPractica\\TDDPractica.csproj|solutionrelative:tddpractica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -14,17 +22,55 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FuncionesTest.cs",
+              "DocumentMoniker": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TestPruebasUnitariasApp\\FuncionesTest.cs",
+              "RelativeDocumentMoniker": "TestPruebasUnitariasApp\\FuncionesTest.cs",
+              "ToolTip": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TestPruebasUnitariasApp\\FuncionesTest.cs",
+              "RelativeToolTip": "TestPruebasUnitariasApp\\FuncionesTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:31:42.191Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Funciones.cs",
+              "DocumentMoniker": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\Funciones.cs",
+              "RelativeDocumentMoniker": "TDDPractica\\Funciones.cs",
+              "ToolTip": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\Funciones.cs",
+              "RelativeToolTip": "TDDPractica\\Funciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:08:50.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\yerko\\source\\repos\\TDDPractica\\TDDPractica\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\Program.cs",
               "RelativeDocumentMoniker": "TDDPractica\\Program.cs",
-              "ToolTip": "C:\\Users\\yerko\\source\\repos\\TDDPractica\\TDDPractica\\Program.cs",
+              "ToolTip": "C:\\Users\\Adri\u00E1n\\Desktop\\Grado Superior - DAW\\2\u00BA\\Proyecto Intermodular\\Practica-PF02\\TDDPractica\\Program.cs",
               "RelativeToolTip": "TDDPractica\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T09:05:05.57Z",
               "EditorCaption": ""
