@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TDDPractica")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b73b9b37ae52f2a0fc4b20f291638c36431706c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("TDDPractica")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TDDPractica")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

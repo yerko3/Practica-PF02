@@ -1,0 +1,16 @@
+﻿# Archivos de compilación
+bin/
+obj/
+
+# Configuración de usuario de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Archivos temporales
+*.cache
+*.log
+
+# Dependencias de NuGet
+*.nupkg
+project.lock.json
